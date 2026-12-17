@@ -1,0 +1,70 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "KVADO — sign in",
+        "description": "Enter your KVADO personal account credentials (lk.kvado.ru). The password is stored only in Home Assistant.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "accounts": {
+        "title": "Accounts",
+        "description": "Select the accounts to add to Home Assistant.",
+        "data": {
+          "accounts": "Accounts"
+        }
+      },
+      "reauth_confirm": {
+        "title": "KVADO — re-authentication",
+        "description": "The password for {email} is no longer valid. Enter the new password.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid login or password",
+      "cannot_connect": "Cannot connect to the KVADO API",
+      "unknown": "Unexpected error",
+      "no_accounts": "No accounts found for this login",
+      "no_accounts_selected": "Select at least one account"
+    },
+    "abort": {
+      "already_configured": "This account is already configured",
+      "reauth_successful": "Re-authentication was successful"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "KVADO — options",
+        "description": "Select accounts and whether to show the KVADO panel in the Home Assistant sidebar.",
+        "data": {
+          "accounts": "Accounts",
+          "show_sidebar": "Show in sidebar",
+          "show_balance": "Card “Amount to pay”",
+          "show_meters": "Card “Latest readings”",
+          "show_graphs": "Card “Consumption charts”"
+        }
+      }
+    },
+    "error": {
+      "no_accounts_selected": "Select at least one account"
+    },
+    "abort": {
+      "cannot_connect": "Cannot connect to the KVADO API"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "balance": {
+        "name": "Amount to pay"
+      },
+      "meter": {
+        "name": "{name}"
+      }
+    }
+  }
+}

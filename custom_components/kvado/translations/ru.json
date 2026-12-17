@@ -1,0 +1,70 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "КВАДО — вход",
+        "description": "Введите данные личного кабинета КВАДО (lk.kvado.ru). Пароль хранится только в Home Assistant.",
+        "data": {
+          "email": "Email",
+          "password": "Пароль"
+        }
+      },
+      "accounts": {
+        "title": "Лицевые счета",
+        "description": "Выберите счета, которые нужно добавить в Home Assistant.",
+        "data": {
+          "accounts": "Счета"
+        }
+      },
+      "reauth_confirm": {
+        "title": "КВАДО — повторный вход",
+        "description": "Пароль для {email} больше не подходит. Введите новый пароль.",
+        "data": {
+          "password": "Пароль"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Неверный логин или пароль",
+      "cannot_connect": "Нет связи с сервером КВАДО",
+      "unknown": "Неизвестная ошибка",
+      "no_accounts": "Для этого аккаунта не найдено лицевых счетов",
+      "no_accounts_selected": "Выберите хотя бы один лицевой счёт"
+    },
+    "abort": {
+      "already_configured": "Этот аккаунт уже добавлен",
+      "reauth_successful": "Повторный вход выполнен"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "КВАДО — настройки",
+        "description": "Выберите счета и показ панели «КВАДО» в боковой панели Home Assistant.",
+        "data": {
+          "accounts": "Счета",
+          "show_sidebar": "Показывать в боковой панели",
+          "show_balance": "Карточка «К оплате»",
+          "show_meters": "Карточка «Последние показания»",
+          "show_graphs": "Карточка «Графики расхода»"
+        }
+      }
+    },
+    "error": {
+      "no_accounts_selected": "Выберите хотя бы один лицевой счёт"
+    },
+    "abort": {
+      "cannot_connect": "Нет связи с сервером КВАДО"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "balance": {
+        "name": "К оплате"
+      },
+      "meter": {
+        "name": "{name}"
+      }
+    }
+  }
+}
