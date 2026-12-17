@@ -1,0 +1,60 @@
+send_meter_readings:
+  name: Передать показания счётчиков
+  description: Отправляет показания счётчиков в личный кабинет КВАДО.
+  fields:
+    account_id:
+      name: Лицевой счёт
+      description: ID лицевого счёта.
+      required: true
+      selector:
+        text:
+    values:
+      name: Показания
+      description: Словарь «ID счётчика[:ID тарифа] → показание».
+      required: true
+      selector:
+        object:
+    confirm:
+      name: Подтвердить отправку
+      description: Если выключено, показания только проверяются без отправки.
+      required: false
+      default: false
+      selector:
+        boolean:
+
+download_receipt:
+  name: Скачать квитанцию
+  description: Скачивает PDF квитанции в config/www/kvado и возвращает ссылку.
+  fields:
+    account_id:
+      name: Лицевой счёт
+      description: ID лицевого счёта.
+      required: true
+      selector:
+        text:
+    year:
+      name: Год
+      required: true
+      selector:
+        number:
+          min: 2000
+          max: 2100
+          mode: box
+    month:
+      name: Месяц
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 12
+          mode: box
+
+get_announcement:
+  name: Получить объявление
+  description: Загружает объявление из личного кабинета КВАДО по его ID.
+  fields:
+    id:
+      name: ID объявления
+      required: true
+      selector:
+        text:

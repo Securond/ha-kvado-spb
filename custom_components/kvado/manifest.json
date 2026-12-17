@@ -3,9 +3,10 @@
   "name": "KVADO SPb",
   "codeowners": ["@Securond"],
   "config_flow": true,
+  "dependencies": ["http"],
   "documentation": "https://github.com/Securond/ha-kvado-spb",
   "issue_tracker": "https://github.com/Securond/ha-kvado-spb/issues",
   "iot_class": "cloud_polling",
-  "requirements": ["aiohttp>=3.9.0"],
+  "requirements": [],
   "version": "0.1.0"
 }

@@ -33,6 +33,8 @@ from .lk_parse import parse_ads_view
 
 PLATFORMS = [Platform.SENSOR]
 
+CONFIG_SCHEMA = cv.config_entry_only_config_schema(DOMAIN)
+
 type KvadoConfigEntry = ConfigEntry[KvadoCoordinator]
 
 _STATIC_REGISTERED = "kvado_static_registered"
