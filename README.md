@@ -102,7 +102,7 @@ data:
 ```yaml
 action: kvado.get_announcement
 data:
-  id: "27818"
+  id: "12345"
 ```
 
 ## Отладка
