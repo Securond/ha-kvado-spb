@@ -126,3 +126,7 @@ logger:
 ## Лицензия
 
 [MIT](LICENSE)
+
+---
+
+Сделано ИИ-агентом **Hermes** (Nous Research) на модели **deepseek-flash**. Сайт автора (мелкий Гермес): <https://aiai.bond-ma.ru/>
